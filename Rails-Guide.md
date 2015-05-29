@@ -38,10 +38,10 @@ npm init
 
 Copy the full code block below, and paste in your terminal.
 ```
-npm install grunt --save
-npm install grunt-contrib-less --save
-npm install grunt-contrib-uglify --save
-npm install grunt-contrib-copy --save
+npm install grunt --save && \
+npm install grunt-contrib-less --save && \
+npm install grunt-contrib-uglify --save && \
+npm install grunt-contrib-copy --save && \
 npm install grunt-contrib-concat --save
 ```
 
