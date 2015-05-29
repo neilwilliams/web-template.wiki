@@ -36,7 +36,7 @@ npm init
 * Grunt-contrib-copy
 * Grunt-contrib-concat
 
-Copy the full code block below, and paste in your terminal.
+Copy the full code block below, and paste in your terminal, within your project directory.
 ```
 npm install grunt --save && \
 npm install grunt-contrib-less --save && \
