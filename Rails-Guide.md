@@ -66,7 +66,8 @@ config.i18n.load_path += Dir[Rails.root.join('config', 'locales', 'english', '*.
 ```
 There maybe something similar in there already, commented out. You can overwrite the existing line if it exists.
 
-Your all set! Run your app and you should see it has been setup for you. You will also have your own Gruntfile.js so you can run 'Grunt' to generate any modifications you make to your assets.
+## Your all set!  
+Run your app and you should see it has been setup for you. You will also have your own Gruntfile.js so you can run 'Grunt' to generate any modifications you make to your assets.
 
 * Custom LESS (css) code should be placed in app/assets/stylesheets/main.less
 * Custom JavaScript should be placed in app/assets/javascripts/main.js
